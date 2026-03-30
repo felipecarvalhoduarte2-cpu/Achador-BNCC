@@ -1,0 +1,140 @@
+[
+  {
+    "codigo": "EF01LP01",
+    "ano": "1º ano",
+    "componente": "Língua Portuguesa",
+    "texto": "Reconhecer que textos são lidos e escritos da esquerda para a direita e de cima para baixo da página."
+  },
+  {
+    "codigo": "EF01LP02",
+    "ano": "1º ano",
+    "componente": "Língua Portuguesa",
+    "texto": "Escrever, espontaneamente ou por ditado, palavras e frases de forma alfabética – usando letras/grafemas que representem fonemas."
+  },
+  {
+    "codigo": "EF01MA01",
+    "ano": "1º ano",
+    "componente": "Matemática",
+    "texto": "Utilizar números naturais como indicador de quantidade ou de ordem em diferentes situações cotidianas e reconhecer situações em que os números não indicam contagem nem ordem, mas sim código de identificação."
+  },
+  {
+    "codigo": "EF01MA02",
+    "ano": "1º ano",
+    "componente": "Matemática",
+    "texto": "Contar de maneira exata ou aproximada, utilizando diferentes estratégias como o pareamento e outros agrupamentos."
+  },
+  {
+    "codigo": "EF02CI01",
+    "ano": "2º ano",
+    "componente": "Ciências",
+    "texto": "Identificar de que materiais (metais, madeira, vidro etc.) são fabricados os objetos que fazem parte da vida cotidiana, como esses objetos são utilizados e com quais materiais eram produzidos no passado."
+  },
+  {
+    "codigo": "EF02CI02",
+    "ano": "2º ano",
+    "componente": "Ciências",
+    "texto": "Propor o uso de diferentes materiais para a construção de objetos de uso cotidiano, tendo em vista algumas propriedades desses materiais (flexibilidade, dureza, transparência etc.)."
+  },
+  {
+    "codigo": "EF03GE01",
+    "ano": "3º ano",
+    "componente": "Geografia",
+    "texto": "Identificar e comparar aspectos culturais dos grupos sociais de seus lugares de vivência, seja na cidade, seja no campo."
+  },
+  {
+    "codigo": "EF03GE02",
+    "ano": "3º ano",
+    "componente": "Geografia",
+    "texto": "Identificar, em seus lugares de vivência, marcas de contribuição cultural e econômica de grupos de diferentes origens."
+  },
+  {
+    "codigo": "EF04HI01",
+    "ano": "4º ano",
+    "componente": "História",
+    "texto": "Reconhecer a história como resultado da ação do ser humano no tempo e no espaço, com base na identificação de mudanças e permanências ao longo do tempo."
+  },
+  {
+    "codigo": "EF04HI02",
+    "ano": "4º ano",
+    "componente": "História",
+    "texto": "Identificar mudanças e permanências ao longo do tempo, discutindo os sentidos dos grandes marcos da história da humanidade (nomadismo, desenvolvimento da agricultura e do pastoreio, criação da indústria etc.)."
+  },
+  {
+    "codigo": "EF05CI10",
+    "ano": "5º ano",
+    "componente": "Ciências",
+    "texto": "Identificar algumas constelações no céu, com o apoio de recursos (como mapas celestes e aplicativos digitais), e os períodos do ano em que elas são visíveis no início da noite."
+  },
+  {
+    "codigo": "EF06MA01",
+    "ano": "6º ano",
+    "componente": "Matemática",
+    "texto": "Comparar, ordenar, ler e escrever números naturais e números racionais cuja representação decimal é finita, fazendo uso da reta numérica."
+  },
+  {
+    "codigo": "EF06MA02",
+    "ano": "6º ano",
+    "componente": "Matemática",
+    "texto": "Reconhecer o sistema de numeração decimal, como o que prevaleceu no mundo ocidental, e destacar semelhanças e diferenças com outros sistemas, de modo a sistematizar suas principais características (base, valor posicional e função do zero), utilizando, inclusive, a composição e decomposição de números naturais e números racionais em sua representação decimal."
+  },
+  {
+    "codigo": "EF07CI01",
+    "ano": "7º ano",
+    "componente": "Ciências",
+    "texto": "Discutir a aplicação, ao longo da história, das máquinas simples e propor soluções e invenções para a realização de tarefas mecânicas cotidianas."
+  },
+  {
+    "codigo": "EF08GE01",
+    "ano": "8º ano",
+    "componente": "Geografia",
+    "texto": "Descrever as rotas de dispersão da população humana pelo planeta e os principais fluxos migratórios em diferentes períodos da história, discutindo os fatores históricos e condicionantes físico-naturais associados à distribuição da população humana pelos continentes."
+  },
+  {
+    "codigo": "EF09LP01",
+    "ano": "9º ano",
+    "componente": "Língua Portuguesa",
+    "texto": "Analisar o fenômeno da disseminação de notícias falsas (fake news) nas redes sociais e desenvolver estratégias para reconhecê-las, a partir da verificação/avaliação do veículo, fonte, data e local da publicação, autoria, URL, da formatação da informação e da comparação com diferentes fontes."
+  },
+  {
+    "codigo": "EF15AR01",
+    "ano": "1º a 5º ano",
+    "componente": "Artes",
+    "texto": "Identificar e apreciar formas distintas das artes visuais tradicionais e contemporâneas, cultivando a percepção, o imaginário, a capacidade de simbolizar e o repertório imagético."
+  },
+  {
+    "codigo": "EF15AR08",
+    "ano": "1º a 5º ano",
+    "componente": "Artes",
+    "texto": "Experimentar e apreciar formas distintas de manifestações da dança presentes em diferentes contextos, cultivando a percepção, o imaginário, a capacidade de simbolizar e o repertório corporal."
+  },
+  {
+    "codigo": "EF35EF01",
+    "ano": "3º a 5º ano",
+    "componente": "Educação Física",
+    "texto": "Experimentar e fruir brincadeiras e jogos populares do Brasil e do mundo, incluindo aqueles de matriz indígena e africana, e recriá-los, valorizando a importância desse patrimônio histórico cultural."
+  },
+  {
+    "codigo": "EM13CHS101",
+    "ano": "Ensino Médio",
+    "componente": "Ciências Humanas e Sociais",
+    "texto": "Identificar, analisar e comparar diferentes fontes e narrativas expressas em diversas linguagens, com vistas à compreensão de ideias filosóficas e de processos e eventos históricos, geográficos, políticos, econômicos, sociais, ambientais e culturais."
+  },
+  {
+    "codigo": "EM13LGG101",
+    "ano": "Ensino Médio",
+    "componente": "Linguagens",
+    "texto": "Compreender e analisar processos de produção e circulação de discursos, nas diferentes linguagens, para fazer escolhas fundamentadas em função dos interesses pessoais e coletivos."
+  },
+  {
+    "codigo": "EM13MAT101",
+    "ano": "Ensino Médio",
+    "componente": "Matemática",
+    "texto": "Interpretar criticamente situações econômicas, sociais e fatos relativos às Ciências da Natureza que envolvam a variação de grandezas, pela análise dos gráficos das funções representadas e das taxas de variação, com ou sem apoio de tecnologias digitais."
+  },
+  {
+    "codigo": "EM13CNT101",
+    "ano": "Ensino Médio",
+    "componente": "Ciências da Natureza",
+    "texto": "Analisar e representar, com ou sem o uso de dispositivos e de aplicativos digitais específicos, as transformações e conservações em sistemas que envolvam quantidade de matéria, de energia e de movimento para realizar previsões sobre seus comportamentos em situações cotidianas e em processos produtivos que priorizem o desenvolvimento sustentável, o uso consciente dos recursos naturais e a preservação da vida em todas as suas formas."
+  }
+]

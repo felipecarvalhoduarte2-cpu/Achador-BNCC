@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Achador BNCC - Busca rápida e prática de habilidades da Base Nacional Comum Curricular (BNCC).">
+    <title>Achador BNCC</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Achador BNCC</h1>
+            <p>Busca rápida e prática de habilidades da Base Nacional Comum Curricular</p>
+        </div>
+    </header>
+
+    <div class="container pb-2">
+        <!-- 2. Área de Anúncio (Topo) -->
+        <div class="ad-box ad-horizontal">
+            <span>Espaço para anúncio horizontal</span>
+            <!-- INSTRUÇÃO: Substitua este comentário pelo código real do seu anúncio (ex: Google AdSense) -->
+        </div>
+
+        <!-- 3. Área de Busca -->
+        <section class="search-section">
+            <div class="search-group">
+                <input type="text" id="searchInput" placeholder="Digite código, tema, disciplina ou palavra-chave">
+            </div>
+            <div class="filters-group">
+                <select id="yearFilter">
+                    <option value="">Todos os anos</option>
+                    <option value="1º ano">1º ano</option>
+                    <option value="2º ano">2º ano</option>
+                    <option value="3º ano">3º ano</option>
+                    <option value="4º ano">4º ano</option>
+                    <option value="5º ano">5º ano</option>
+                    <option value="6º ano">6º ano</option>
+                    <option value="7º ano">7º ano</option>
+                    <option value="8º ano">8º ano</option>
+                    <option value="9º ano">9º ano</option>
+                    <option value="1º a 5º ano">1º a 5º ano</option>
+                    <option value="3º a 5º ano">3º a 5º ano</option>
+                    <option value="Ensino Médio">Ensino Médio</option>
+                </select>
+                <select id="componentFilter">
+                    <option value="">Todos os componentes</option>
+                    <option value="Língua Portuguesa">Língua Portuguesa</option>
+                    <option value="Matemática">Matemática</option>
+                    <option value="Ciências">Ciências</option>
+                    <option value="Geografia">Geografia</option>
+                    <option value="História">História</option>
+                    <option value="Artes">Artes</option>
+                    <option value="Educação Física">Educação Física</option>
+                    <option value="Ciências Humanas e Sociais">Ciências Humanas e Sociais</option>
+                    <option value="Linguagens">Linguagens</option>
+                    <option value="Ciências da Natureza">Ciências da Natureza</option>
+                </select>
+                <button id="clearFiltersBtn" class="btn-clear">Limpar filtros</button>
+            </div>
+        </section>
+
+        <!-- 4. Área Superior de Controle -->
+        <section class="controls-section">
+            <div class="results-count" id="resultsCount">Carregando dados...</div>
+            <button id="copyAllBtn" class="btn-primary">Copiar todos os resultados</button>
+        </section>
+
+        <!-- 5. Área Principal (Layout) -->
+        <main class="main-layout">
+            <!-- 6. Resultados (Esquerda no desktop) -->
+            <div class="results-column" id="resultsContainer">
+                <!-- Os cards de habilidades serão inseridos aqui dinamicamente pelo JavaScript -->
+            </div>
+
+            <!-- 7. Anúncio Lateral (Direita no desktop) -->
+            <aside class="ads-column">
+                <div class="ad-box ad-lateral">
+                    <span>Espaço para anúncio lateral</span>
+                    <!-- INSTRUÇÃO: Substitua este comentário pelo código real do seu anúncio lateral -->
+                </div>
+            </aside>
+        </main>
+
+        <!-- 8. Anúncio Inferior -->
+        <div class="ad-box ad-inferior mt-2">
+            <span>Espaço para anúncio inferior</span>
+            <!-- INSTRUÇÃO: Substitua este comentário pelo código real do seu anúncio inferior -->
+        </div>
+    </div>
+
+    <!-- 9. Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <p>Achador BNCC &copy; 2026 - Ferramenta utilitária de busca. Não possui vínculo oficial com o MEC.</p>
+        </div>
+    </footer>
+
+    <!-- Elemento para mensagem de Toast (feedback de cópia) -->
+    <div id="toast" class="toast">Copiado para a área de transferência!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
